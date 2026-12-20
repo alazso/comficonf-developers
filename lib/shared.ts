@@ -38,7 +38,7 @@ export const releaseLinks: Record<ReleaseLinkKey, string | null> = {
   /** Public repository with the developer API, the demo plugin and the developer guide. */
   apiRepository: 'https://github.com/alazso/comficonf-api',
   /** GitHub release of the public API repository with the API JAR, the demo plugin JAR and SHA256SUMS. */
-  githubRelease: null,
+  githubRelease: 'https://github.com/alazso/comficonf-api/releases/tag/v0.1.0',
   /** The artifact on Maven Central. */
   mavenCentral: 'https://central.sonatype.com/artifact/com.comficonf/comficonf-api',
   /** Javadoc of the published artifact. */
